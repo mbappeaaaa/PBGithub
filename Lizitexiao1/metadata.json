@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gesture Particle System",
+  "description": "Real-time 3D particle system controlled by hand gestures using Three.js and MediaPipe.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
